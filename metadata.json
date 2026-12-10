@@ -1,0 +1,6 @@
+{
+  "name": "IDEATRIX",
+  "description": "Videojuego educativo de aventuras para aprendices del SENA sobre ciencia, investigación y tecnología. Explora, descubre, aprende e imagina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
