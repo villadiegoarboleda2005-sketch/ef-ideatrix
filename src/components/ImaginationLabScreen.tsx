@@ -92,7 +92,7 @@ export const ImaginationLabScreen: React.FC<ImaginationLabScreenProps> = ({
     <div className="max-w-7xl mx-auto py-6 px-4 sm:px-6 space-y-6">
       <div>
         <p className="text-xs font-medium text-amber-300 mb-1">
-          Inspirado en «Generando Ideas» de Jack Foster · Pensamiento creativo
+          Inspirado en &quot;¿Cómo generar ideas?&quot; de Jack Foster
         </p>
         <h1 className="font-display text-3xl font-bold text-white">El Laboratorio de la Imaginación</h1>
         <p className="text-sm text-slate-300 mt-1 max-w-2xl">
